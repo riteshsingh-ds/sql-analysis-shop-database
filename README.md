@@ -1,7 +1,7 @@
 # SQL Analysis of a Shop Database
 
 Workora Data Science Internship — **Task 2 of 7**  
-Built with **Python, SQLite, pandas, and Matplotlib** by **Ritesh Kumar Singh** (B.Tech CSE - Data Science, Technocrats Institute of Technology, Bhopal).
+Built with **Python, SQLite, pandas, and Matplotlib** by **Ritesh Kumar Singh** (B.Tech CSE -- Data Science, Technocrats Institute of Technology, Bhopal).
 
 ## Overview
 Loads a 4-table retail shop database (`customers`, `products`, `orders`, `order_items`) into SQLite and answers business questions using `JOIN`, `GROUP BY`, CTEs, and SQL window functions (`RANK`, running `SUM`, and `LAG`).
