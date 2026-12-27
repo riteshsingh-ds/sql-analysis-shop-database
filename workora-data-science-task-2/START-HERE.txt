@@ -1,0 +1,96 @@
+WORKORA TASK KIT
+Data Science - Task 2 of 7: SQL Analysis of a Shop Database
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will load a made-up online shop's customers, products and orders into an
+SQLite database and answer business questions with SQL: monthly revenue, the
+products that earn the most, cancelled orders by city, the top customers in
+each city (window functions) and the days between a customer's orders (LAG).
+Each query gets one sentence on what it means for the shop.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-sql-guide.pdf
+    The four tables and their keys, which orders count as revenue, the order
+    in which SQL reads a query, window functions with examples, the results
+    to expect, strong and weak sentences, and common problems.
+- 2-sql-starter.ipynb
+    A Python notebook that loads the four tables into SQLite and answers the
+    first question as a worked example. The other queries and your sentences
+    are left for you, with a check cell.
+- ds_shop_database_v1.zip
+    The shop database: customers.csv, products.csv, orders.csv and
+    order_items.csv, with a README. Upload the ZIP file as it is: the
+    notebook unzips it.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-sql-guide.pdf, especially "How SQL reads a query" and "Window
+    functions keep every row".
+2.  Open 2-sql-starter.ipynb in Colab, upload ds_shop_database_v1.zip, then
+    Runtime, Run all.
+3.  Decide which orders count as revenue and write down why.
+4.  Write the queries for the top ten products and the cancelled share in
+    each city.
+5.  Write the two window-function queries: a rank within each city, and a
+    running total of revenue.
+6.  Use LAG for the days between orders, add one sentence under every
+    result, and run the check cell.
+
+WHAT TO HAND IN
+---------------
+- A Colab notebook or GitHub repository link with your queries, results and
+  notes.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Each query is shown together with its result.
+[ ] Revenue uses quantity x unit_price and your chosen order statuses.
+[ ] The sentences use numbers from the results and say what the shop could
+    do.
+[ ] The link opens in a private window without asking to sign in.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    (and the data file, if any).
+- SQLite: the SELECT statement
+    https://www.sqlite.org/lang_select.html
+    FROM, JOIN, WHERE, GROUP BY, ORDER BY, LIMIT and WITH, from the people
+    who make SQLite.
+- SQLite: window functions
+    https://www.sqlite.org/windowfunctions.html
+    RANK, DENSE_RANK, ROW_NUMBER, LAG and running totals with OVER (...).
+- SQLite: date and time functions
+    https://www.sqlite.org/lang_datefunc.html
+    julianday() and the other date functions, with examples.
+- pandas: DataFrame.to_sql
+    https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_sql.html
+    Writing a table into a database, with index and if_exists.
+- pandas: read_sql_query
+    https://pandas.pydata.org/docs/reference/api/pandas.read_sql_query.html
+    Running a query and getting the result back as a table.
+
+PLEASE NOTE
+-----------
+- The practice data in this kit is made up. It describes no real person or
+  business and is for learning only.
+- The notebook runs in Google Colab or Jupyter. In Colab: Upload notebook
+  (on the start page, or File, then Upload notebook); open the Files panel
+  (the folder in the left-hand bar), add the data file, and only then choose
+  Runtime, Run all.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
